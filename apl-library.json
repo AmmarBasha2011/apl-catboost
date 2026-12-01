@@ -1,0 +1,20 @@
+{
+  "name": "catboost",
+  "package": "catboost",
+  "version": "1.0.0",
+  "title": "مكتبة catboost — تعلم الآلة للغة APL",
+  "description": "تعلم الآلة. كلمات عربية للغة APL تلف حزمة catboost.",
+  "entry": "catboost_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "catboost"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "catboost"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-catboost"
+}
